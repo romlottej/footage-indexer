@@ -1,6 +1,14 @@
 # footage-indexer
 
-Indexes raw video so an AI editor can choose clips by reading a short text instead of watching everything. Runs offline on a Windows PC with its own local AI. The footage never leaves the PC and is never changed.
+Made for AI video editors. Get more for your tokens: a local AI on your own PC watches the raw clips once and writes down what is in them, so Claude, Codex or another AI agent chooses clips by reading a short text instead of looking through everything.
+
+- **Watching costs no tokens.** It runs offline on a Windows PC. Your agent only spends tokens on reading the index and on the few moments it wants to check.
+- **Works as is.** The index is plain text, pictures and subtitle files next to the footage. Any agent that can read files can use it, there is no plugin to install.
+- **The footage is never changed**, and the indexer uploads nothing.
+
+Tell your agent something like this:
+
+> Before you edit, read `_index/INDEX.md` in the footage folder, and `_index/SPEECH.md` if people talk. Choose the clips from there, and look at the real moment before the final cut.
 
 In every folder that holds videos it makes one subfolder, `_index`:
 
