@@ -1,0 +1,8 @@
+config.json
+__pycache__/
+models/
+index/
+speed.json
+queue.txt
+*.exe
+ai.log

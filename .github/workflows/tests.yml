@@ -1,0 +1,19 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  indexer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-dejavu-core && pip install -q numpy
+      - run: python -W ignore -m unittest discover tests
+  window:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmd /c "pc\build.cmd Footage.exe"
+      - run: if (!(Test-Path Footage.exe)) { exit 1 }

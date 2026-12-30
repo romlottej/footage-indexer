@@ -1,0 +1,30 @@
+{
+  "roots": [
+    "F:/"
+  ],
+  "out": "index",
+  "skip": [
+    "F:/Claude",
+    "$RECYCLE.BIN",
+    "System Volume Information",
+    "Adobe Premiere Pro Video Previews",
+    "Adobe Premiere Pro Audio Previews",
+    "Adobe Premiere Pro Auto-Save",
+    "Media Cache",
+    "Media Cache Files",
+    "Peak Files"
+  ],
+  "ffmpeg": "bin/ffmpeg.exe",
+  "ffprobe": "bin/ffprobe.exe",
+  "whisper": "bin/whisper/whisper-cli.exe",
+  "whisper_model": "models/ggml-large-v3-turbo-q5_0.bin",
+  "vad_model": "models/ggml-silero-v6.2.0.bin",
+  "languages": "auto",
+  "llama_server": "bin/llama/llama-server.exe",
+  "vision_model": "models/Qwen3.6-35B-A3B-UD-Q4_K_S.gguf",
+  "vision_mmproj": "models/Qwen3.6-35B-A3B-mmproj-F16.gguf",
+  "vision_url": "",
+  "font": "C:/Windows/Fonts/arial.ttf",
+  "parakeet": "bin/whisper/parakeet-cli.exe",
+  "parakeet_model": "models/ggml-parakeet-tdt-0.6b-v3-q8_0.bin"
+}
